@@ -1,0 +1,7 @@
+# Example automation commands
+WAIT 2000
+MOVE 500 500
+CLICK
+WAIT 1000
+CTRL_A
+WAIT 1000
